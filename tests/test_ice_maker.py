@@ -479,6 +479,7 @@ class TestPollKeepsPushedState:
         coordinator._states = {DEV: existing}
         coordinator._transport = TransportHealthTracker()
         coordinator._bff_thermometer_ids = set()
+        coordinator._ble_only_ids = set()
         coordinator._sensor_reading_changed_at = {}
         coordinator.update_interval = None
         coordinator._api_client = MagicMock()
