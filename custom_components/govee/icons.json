@@ -200,6 +200,9 @@
       }
     },
     "sensor": {
+      "ice_maker_nightlight_style": {
+        "default": "mdi:palette-outline"
+      },
       "rate_limit_remaining": {
         "default": "mdi:speedometer"
       },
@@ -254,6 +257,12 @@
       },
       "last_measurement": {
         "default": "mdi:clock-check-outline"
+      },
+      "ice_maker_production_mass": {
+        "default": "mdi:weight"
+      },
+      "ice_maker_cleaning_hours": {
+        "default": "mdi:timer-outline"
       },
       "ice_maker_run_state": {
         "default": "mdi:snowflake",
