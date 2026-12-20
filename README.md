@@ -16,6 +16,12 @@
 
 </div>
 
+> [!NOTE]
+> **This is a personal fork, with no support.** It carries extra changes, including open pull requests merged before the
+> original project has accepted them, and most have not been tried here on real devices. Please use the
+> [original project](https://github.com/lasswellt/govee-homeassistant) unless you know you want this one.
+> The badges and links below are the original project's.
+
 > **Hub (cloud)** · IoT class `cloud_push` (MQTT + polling) · UI‑only config, no YAML
 
 **Contents:** [What this is](#what-this-is) · [Supported devices](#supported-govee-devices) · [Install](#how-to-install-govee-in-home-assistant) · [Set up](#set-up) · [Options](#configuration-options) · [Real-time & LAN](#real-time-updates--local-lan-control) · [Segments](#rgbic-segment-control) · [Scenes](#scenes-diy-music--dreamview) · [Sensors](#thermometers--sensors) · [Limitations](#known-limitations) · [Services](#services) · [Examples](#example-automations) · [Removal](#removing-the-integration) · [Troubleshooting](#troubleshooting) · [Diagnostics](#diagnostics--debug-logging)
