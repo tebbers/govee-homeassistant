@@ -69,8 +69,9 @@ TANK_FRAME_DEHUMIDIFIER_SKUS = frozenset({"H7150"})
 
 # Kettles whose AWS IoT push (``sta`` temperatures and BLE-format status
 # frames, see kettle/frames.py) is decoded. Verified on the H7175 and the
-# H7170 (#278, same frames, correct 104-212 F on hardware).
-KETTLE_FRAME_SKUS = frozenset({"H7170", "H7175"})
+# H7170 (#278, same frames, correct 104-212 F on hardware). The H7173
+# sends the same frames (upstream PR 367).
+KETTLE_FRAME_SKUS = frozenset({"H7170", "H7173", "H7175"})
 # Kettles with the H717A's frame layout (same opcodes, one-byte presets, a
 # schedule frame; decode_h717a_frames), from a live capture on 2026-12-12.
 KETTLE_H717A_FRAME_SKUS = frozenset({"H717A"})
